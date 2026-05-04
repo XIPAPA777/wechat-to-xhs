@@ -280,8 +280,8 @@ cat > /tmp/xhs-from-wechat-data.json << 'JSONEOF'
 {...the complete JSON...}
 JSONEOF
 
-# Render with xhs-daily-deep-post's generator
-NODE_PATH=/app/browser-api/node_modules node ~/.claude/skills/xhs-daily-deep-post/scripts/generate_article.js \
+# Render with wechat-to-xhs's own renderer (warm parchment theme)
+NODE_PATH=/app/browser-api/node_modules node ~/.claude/skills/wechat-to-xhs/scripts/generate_wechat_article.js \
   --input /tmp/xhs-from-wechat-data.json \
   --output-dir ./outputs/xhs-from-wechat \
   [--infographic-0 outputs/${SLUG}_img1_keyword.png] \
@@ -413,14 +413,13 @@ After user selects title:
 
 # File Dependencies
 
-This skill does NOT have its own rendering scripts. It reuses:
+This skill has its own renderer with a unique "warm parchment" visual theme:
 
 | Component | Path | Purpose |
 |-----------|------|---------|
-| `generate_article.js` | `~/.claude/skills/xhs-daily-deep-post/scripts/generate_article.js` | HTML → PNG renderer |
-| `templates.js` | `~/.claude/skills/xhs-daily-deep-post/scripts/templates.js` | Visual theme & card templates |
-| `setup.sh` | `~/.claude/skills/xhs-daily-deep-post/scripts/setup.sh` | Environment setup (fonts, Puppeteer) |
-| `image_generator.py` | `~/.claude/skills/xhs-daily-deep-post/scripts/image_generator.py` | (not used, images come from wechat outputs) |
+| `generate_wechat_article.js` | `~/.claude/skills/wechat-to-xhs/scripts/generate_wechat_article.js` | HTML → PNG renderer (self-contained) |
+| `templates_wechat.js` | `~/.claude/skills/wechat-to-xhs/scripts/templates_wechat.js` | Warm parchment visual theme & card templates |
+| `setup.sh` | `~/.claude/skills/xhs-daily-deep-post/scripts/setup.sh` | Environment setup (fonts, Puppeteer) - shared |
 
 ---
 
