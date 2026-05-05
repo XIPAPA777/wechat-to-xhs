@@ -54,8 +54,9 @@ GOOD: Run the entire pipeline silently, output ALL results at once (images + 3 t
 | positioning | AI 时代产品经理职业升级号 |
 | tone | 保留公众号原文语气，不做额外改写 |
 | fixed_tags | #AI产品经理, #产品经理成长 |
-| category_label | 每日一学 |
+| category_label | 思考沉淀 |
 | source_label | 职场方法论沉淀 |
+| bottom_badge | AI产品都在想什么 |
 
 ---
 
@@ -222,8 +223,8 @@ From the parsed article (frontmatter + content):
 | Cover Field | Source | Fallback |
 |---|---|---|
 | `main_title` | Article title 的核心概念词（4-8 chars） | 从 H2 标题中提取最核心的概念 |
-| `category_label` | Fixed: "每日一学" | — |
-| `source_label` | Fixed: "公众号精读" | — |
+| `category_label` | Fixed: "思考沉淀"（右上角标签） | — |
+| `source_label` | Fixed: "职场方法论沉淀"（左上角标签） | — |
 | `article_title` | 从 frontmatter `title` 改写为小红书标题风格（见标题公式） | 直接用原标题 + ==高亮== |
 | `hook` | frontmatter `subtitle`，或从文章第一段提取核心洞察 | 从第一段截取最有冲击力的一句 |
 
@@ -403,8 +404,9 @@ After user selects title:
 | Infographic | Reuse from wechat outputs if exists |
 | Fixed tags | #AI产品经理, #产品经理成长 |
 | Dynamic tags count | 3 |
-| Category label | 每日一学 |
-| Source label | 公众号精读 |
+| Category label | 思考沉淀 |
+| Source label | 职场方法论沉淀 |
+| Bottom badge | AI产品都在想什么 |
 | Output directory | ./outputs/xhs-from-wechat |
 | Paragraph max chars | 120 |
 | Paragraph min chars | 30 |
@@ -431,8 +433,8 @@ The JSON written to `/tmp/xhs-from-wechat-data.json` must conform to:
 {
   "cover": {
     "main_title": "概念词 4-8 chars",
-    "category_label": "每日一学",
-    "source_label": "公众号精读",
+    "category_label": "思考沉淀",
+    "source_label": "职场方法论沉淀",
     "article_title": "小红书标题（含 ==高亮== 和 \\n 换行）",
     "hook": "副标题/钩子句"
   },
@@ -499,8 +501,8 @@ Agent 4.0 首次支持多文件重构：它会先读懂项目架构，再动手�
 {
   "cover": {
     "main_title": "Replit Agent",
-    "category_label": "每日一学",
-    "source_label": "公众号精读",
+    "category_label": "思考沉淀",
+    "source_label": "职场方法论沉淀",
     "article_title": "三天实测Replit 4.0：\nAI编程终于从玩具==变成了武器==",
     "hook": "我才意识到：AI编程的瓶颈早就不是写代码，而是理解需求"
   },

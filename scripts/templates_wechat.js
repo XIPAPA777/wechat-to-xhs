@@ -62,7 +62,7 @@ function processText(str) {
 function generateCoverHTML(coverData, coverImagePath) {
   const {
     main_title = '',
-    category_label = '每日一学',
+    category_label = '思考沉淀',
     source_label = '职场方法论沉淀',
     article_title = '',
     hook = '',
@@ -206,7 +206,7 @@ function generateCoverHTML(coverData, coverImagePath) {
       </div>
     </div>
     <div class="bottom-section">
-      <div class="bottom-badge">职场方法论沉淀</div>
+      <div class="bottom-badge">AI产品都在想什么</div>
     </div>
   </div>
 </body>
